@@ -101,5 +101,5 @@ This project showcases how web applications can be effectively deployed and scal
 
 ## 🔗 Demo and Source Code
 
-- 🎥 [Demo Video](https://drive.google.com/file/d/19bmRuXCdYvgaSPq3rktsGWqowphobfwG/view?usp=sharing )  
-- 🧾 [GitHub Repository](https://github.com/AlviraSayyad/Cloud.git)
+- 🎥 [Demo Video](https://drive.google.com/file/d/1DT6if4lSn27Tgbo71Tvk9hzBSHGczvSp/view?usp=drivesdk)  
+- 🧾 [GitHub Repository](https://github.com/uzma-005/AWS)
